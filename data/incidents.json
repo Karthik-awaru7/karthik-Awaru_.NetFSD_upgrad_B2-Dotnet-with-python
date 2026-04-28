@@ -1,0 +1,98 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database connection timeout on prod-db01",
+    "description": "Production database is experiencing connection timeouts. System is down.",
+    "reported_by": "ops-team",
+    "timestamp": "2024-08-12T10:30:00Z",
+    "assigned_team": "infra"
+  },
+  {
+    "id": "INC002",
+    "title": "Suspicious login attempts from unknown IP",
+    "description": "Multiple brute-force login attempts detected from 192.168.50.22",
+    "reported_by": "security-bot",
+    "timestamp": "2024-08-12T14:05:00Z",
+    "assigned_team": "security"
+  },
+  {
+    "id": "INC003",
+    "title": "Checkout service returning NullPointerException",
+    "description": "App is throwing NullPointerException on checkout flow. HTTP-500 errors seen.",
+    "reported_by": "dev-team",
+    "timestamp": "2024-08-12T13:15:00Z",
+    "assigned_team": "backend"
+  },
+  {
+    "id": "INC004",
+    "title": "Network switch offline in DC rack B",
+    "description": "Core switch VLAN 10 is down causing outage. TCP connections dropping.",
+    "reported_by": "noc-team",
+    "timestamp": "2024-08-12T09:00:00Z",
+    "assigned_team": "network"
+  },
+  {
+    "id": "INC005",
+    "title": "Ransomware signature detected on workstation",
+    "description": "Ransomware malware detected on workstation PC-042 in production network.",
+    "reported_by": "edr-tool",
+    "timestamp": "2024-08-12T11:45:00Z",
+    "assigned_team": "security"
+  },
+  {
+    "id": "INC006",
+    "title": "Payment gateway timeout — Stripe API 503",
+    "description": "Stripe API returning HTTP-503. Payment service unavailable, timing out.",
+    "reported_by": "monitoring",
+    "timestamp": "2024-08-12T12:11:00Z",
+    "assigned_team": "backend"
+  },
+  {
+    "id": "INC007",
+    "title": "Intermittent packet loss on VLAN 30",
+    "description": "VLAN 30 experiencing intermittent packet loss. Degraded performance observed.",
+    "reported_by": "noc-team",
+    "timestamp": "2024-08-12T15:00:00Z",
+    "assigned_team": "network"
+  },
+  {
+    "id": "INC008",
+    "title": "Phishing email reported by 3 employees",
+    "description": "Multiple employees received a phishing email with suspicious attachment.",
+    "reported_by": "helpdesk",
+    "timestamp": "2024-08-12T11:00:00Z",
+    "assigned_team": "security"
+  },
+  {
+    "id": "INC009",
+    "title": "API response slow — P95 latency 4.2s",
+    "description": "API is slow and degraded. Response time warning threshold breached.",
+    "reported_by": "apm-tool",
+    "timestamp": "2024-08-12T13:50:00Z",
+    "assigned_team": "backend"
+  },
+  {
+    "id": "INC010",
+    "title": "Scheduled job failed — non-production env",
+    "description": "Nightly batch job threw an error code JOB-404 in staging environment.",
+    "reported_by": "scheduler",
+    "timestamp": "2024-08-12T02:00:00Z",
+    "assigned_team": "backend"
+  },
+  {
+    "id": "INC011",
+    "title": "Minor firewall rule misconfiguration found",
+    "description": "Firewall rule misconfiguration detected but not actively exploited. Low risk.",
+    "reported_by": "audit-scan",
+    "timestamp": "2024-08-12T16:00:00Z",
+    "assigned_team": "security"
+  },
+  {
+    "id": "INC012",
+    "title": "DNS resolution intermittent on 10.2.0.0/16",
+    "description": "DNS intermittent failures observed on subnet 10.2.0.0. UDP queries degraded.",
+    "reported_by": "monitoring",
+    "timestamp": "2024-08-12T14:30:00Z",
+    "assigned_team": "network"
+  }
+]

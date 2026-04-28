@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>IT Incident Auto-Triage Report</title>
+
+<style>
+body {
+    font-family: Arial;
+    background:#f4f6f8;
+    padding:20px;
+}
+
+h1 {
+    background:#1a2744;
+    color:white;
+    padding:15px;
+    border-radius:8px;
+}
+
+.section {
+    background:white;
+    padding:18px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 1px 4px rgba(0,0,0,.1);
+}
+
+.cards {
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.card {
+    background:white;
+    padding:20px;
+    width:130px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 1px 4px rgba(0,0,0,.1);
+}
+
+.num {
+    font-size:28px;
+    font-weight:bold;
+}
+
+.lbl {
+    font-size:13px;
+    color:#666;
+    margin-top:5px;
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th {
+    background:#1a3d8f;
+    color:white;
+    padding:12px;
+    text-align:left;
+}
+
+td {
+    padding:12px;
+    border-bottom:1px solid #eee;
+    font-size:14px;
+}
+
+tr:hover {
+    background:#fafafa;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>
+IT Incident Auto-Triage Report —
+Generated 2026-04-28 16:23
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<div class="num">12</div>
+<div class="lbl">Total</div>
+</div>
+
+<div class="card">
+<div class="num" style="color:#E24B4A">4</div>
+<div class="lbl">Critical</div>
+</div>
+
+<div class="card">
+<div class="num" style="color:#EF9F27">2</div>
+<div class="lbl">High</div>
+</div>
+
+<div class="card">
+<div class="num" style="color:#378ADD">5</div>
+<div class="lbl">Medium</div>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Breakdown by Type</h2>
+
+                <span style="
+                    background:#d7f5d7;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    app: 5
+                </span>
+                
+                <span style="
+                    background:#cfe8ff;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    network: 4
+                </span>
+                
+                <span style="
+                    background:#ffd6e5;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    security: 3
+                </span>
+                
+</div>
+
+<div class="section">
+<h2>Breakdown by Severity</h2>
+
+                <span style="
+                    background:#E24B4A;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    critical: 4
+                </span>
+                
+                <span style="
+                    background:#EF9F27;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    high: 2
+                </span>
+                
+                <span style="
+                    background:#f0c04a;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    medium: 5
+                </span>
+                
+                <span style="
+                    background:#56c271;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    low: 1
+                </span>
+                
+</div>
+
+<div class="section">
+<h2>Breakdown by Team</h2>
+
+                <span style="
+                    background:#ddd;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    infra: 1
+                </span>
+                
+                <span style="
+                    background:#dff4ff;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    network: 3
+                </span>
+                
+                <span style="
+                    background:#dff4ff;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    security: 4
+                </span>
+                
+                <span style="
+                    background:#ddd;
+                    padding:6px 12px;
+                    border-radius:15px;
+                    margin-right:8px;
+                    display:inline-block;
+                    font-size:13px;">
+                    backend: 4
+                </span>
+                
+</div>
+
+<div class="section">
+<h2>Incident Details</h2>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Severity</th>
+<th>Type</th>
+<th>Team</th>
+<th>Timestamp</th>
+<th>SNOW</th>
+<th>Jira</th>
+<th>Azure</th>
+</tr>
+</thead>
+
+<tbody>
+
+            <tr>
+                <td>INC001</td>
+                <td>Database connection timeout on prod-db01</td>
+                <td>
+                    <span style="
+                        background:#E24B4A;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        CRITICAL
+                    </span>
+                </td>
+                <td>app</td>
+                <td>infra</td>
+                <td>2024-08-12 10:30</td>
+                <td>MOCKSNOW-001</td>
+                <td>PROJ-001</td>
+                <td>AZURE-001</td>
+            </tr>
+            
+            <tr>
+                <td>INC004</td>
+                <td>Network switch offline in DC rack B</td>
+                <td>
+                    <span style="
+                        background:#E24B4A;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        CRITICAL
+                    </span>
+                </td>
+                <td>network</td>
+                <td>network</td>
+                <td>2024-08-12 09:00</td>
+                <td>MOCKSNOW-002</td>
+                <td>PROJ-002</td>
+                <td>AZURE-002</td>
+            </tr>
+            
+            <tr>
+                <td>INC005</td>
+                <td>Ransomware signature detected on workstation</td>
+                <td>
+                    <span style="
+                        background:#E24B4A;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        CRITICAL
+                    </span>
+                </td>
+                <td>security</td>
+                <td>security</td>
+                <td>2024-08-12 11:45</td>
+                <td>MOCKSNOW-003</td>
+                <td>PROJ-003</td>
+                <td>AZURE-003</td>
+            </tr>
+            
+            <tr>
+                <td>INC010</td>
+                <td>Scheduled job failed â€” non-production env</td>
+                <td>
+                    <span style="
+                        background:#E24B4A;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        CRITICAL
+                    </span>
+                </td>
+                <td>app</td>
+                <td>backend</td>
+                <td>2024-08-12 02:00</td>
+                <td>MOCKSNOW-004</td>
+                <td>PROJ-004</td>
+                <td>AZURE-004</td>
+            </tr>
+            
+            <tr>
+                <td>INC002</td>
+                <td>Suspicious login attempts from unknown IP</td>
+                <td>
+                    <span style="
+                        background:#EF9F27;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        HIGH
+                    </span>
+                </td>
+                <td>security</td>
+                <td>security</td>
+                <td>2024-08-12 14:05</td>
+                <td>MOCKSNOW-005</td>
+                <td>PROJ-005</td>
+                <td>AZURE-005</td>
+            </tr>
+            
+            <tr>
+                <td>INC006</td>
+                <td>Payment gateway timeout â€” Stripe API 503</td>
+                <td>
+                    <span style="
+                        background:#EF9F27;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        HIGH
+                    </span>
+                </td>
+                <td>app</td>
+                <td>backend</td>
+                <td>2024-08-12 12:11</td>
+                <td>MOCKSNOW-006</td>
+                <td>PROJ-006</td>
+                <td>AZURE-006</td>
+            </tr>
+            
+            <tr>
+                <td>INC007</td>
+                <td>Intermittent packet loss on VLAN 30</td>
+                <td>
+                    <span style="
+                        background:#378ADD;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        MEDIUM
+                    </span>
+                </td>
+                <td>network</td>
+                <td>network</td>
+                <td>2024-08-12 15:00</td>
+                <td>MOCKSNOW-007</td>
+                <td>PROJ-007</td>
+                <td>AZURE-007</td>
+            </tr>
+            
+            <tr>
+                <td>INC008</td>
+                <td>Phishing email reported by 3 employees</td>
+                <td>
+                    <span style="
+                        background:#378ADD;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        MEDIUM
+                    </span>
+                </td>
+                <td>security</td>
+                <td>security</td>
+                <td>2024-08-12 11:00</td>
+                <td>MOCKSNOW-008</td>
+                <td>PROJ-008</td>
+                <td>AZURE-008</td>
+            </tr>
+            
+            <tr>
+                <td>INC009</td>
+                <td>API response slow â€” P95 latency 4.2s</td>
+                <td>
+                    <span style="
+                        background:#378ADD;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        MEDIUM
+                    </span>
+                </td>
+                <td>app</td>
+                <td>backend</td>
+                <td>2024-08-12 13:50</td>
+                <td>MOCKSNOW-009</td>
+                <td>PROJ-009</td>
+                <td>AZURE-009</td>
+            </tr>
+            
+            <tr>
+                <td>INC011</td>
+                <td>Minor firewall rule misconfiguration found</td>
+                <td>
+                    <span style="
+                        background:#378ADD;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        MEDIUM
+                    </span>
+                </td>
+                <td>network</td>
+                <td>security</td>
+                <td>2024-08-12 16:00</td>
+                <td>MOCKSNOW-010</td>
+                <td>PROJ-010</td>
+                <td>AZURE-010</td>
+            </tr>
+            
+            <tr>
+                <td>INC012</td>
+                <td>DNS resolution intermittent on 10.2.0.0/16</td>
+                <td>
+                    <span style="
+                        background:#378ADD;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        MEDIUM
+                    </span>
+                </td>
+                <td>network</td>
+                <td>network</td>
+                <td>2024-08-12 14:30</td>
+                <td>MOCKSNOW-011</td>
+                <td>PROJ-011</td>
+                <td>AZURE-011</td>
+            </tr>
+            
+            <tr>
+                <td>INC003</td>
+                <td>Checkout service returning NullPointerException</td>
+                <td>
+                    <span style="
+                        background:#639922;
+                        color:white;
+                        padding:4px 10px;
+                        border-radius:15px;
+                        font-size:12px;">
+                        LOW
+                    </span>
+                </td>
+                <td>app</td>
+                <td>backend</td>
+                <td>2024-08-12 13:15</td>
+                <td>MOCKSNOW-012</td>
+                <td>PROJ-012</td>
+                <td>AZURE-012</td>
+            </tr>
+            
+</tbody>
+</table>
+
+</div>
+
+</body>
+</html>

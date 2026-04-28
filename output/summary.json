@@ -1,0 +1,170 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database connection timeout on prod-db01",
+    "description": "Production database is experiencing connection timeouts. System is down.",
+    "reported_by": "ops-team",
+    "timestamp": "2024-08-12 10:30:00+00:00",
+    "assigned_team": "infra",
+    "severity": "critical",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-001",
+      "jira": "PROJ-001",
+      "azure": "AZURE-001"
+    }
+  },
+  {
+    "id": "INC004",
+    "title": "Network switch offline in DC rack B",
+    "description": "Core switch VLAN 10 is down causing outage. TCP connections dropping.",
+    "reported_by": "noc-team",
+    "timestamp": "2024-08-12 09:00:00+00:00",
+    "assigned_team": "network",
+    "severity": "critical",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-002",
+      "jira": "PROJ-002",
+      "azure": "AZURE-002"
+    }
+  },
+  {
+    "id": "INC005",
+    "title": "Ransomware signature detected on workstation",
+    "description": "Ransomware malware detected on workstation PC-042 in production network.",
+    "reported_by": "edr-tool",
+    "timestamp": "2024-08-12 11:45:00+00:00",
+    "assigned_team": "security",
+    "severity": "critical",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-003",
+      "jira": "PROJ-003",
+      "azure": "AZURE-003"
+    }
+  },
+  {
+    "id": "INC010",
+    "title": "Scheduled job failed \u00e2\u20ac\u201d non-production env",
+    "description": "Nightly batch job threw an error code JOB-404 in staging environment.",
+    "reported_by": "scheduler",
+    "timestamp": "2024-08-12 02:00:00+00:00",
+    "assigned_team": "backend",
+    "severity": "critical",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-004",
+      "jira": "PROJ-004",
+      "azure": "AZURE-004"
+    }
+  },
+  {
+    "id": "INC002",
+    "title": "Suspicious login attempts from unknown IP",
+    "description": "Multiple brute-force login attempts detected from 192.168.50.22",
+    "reported_by": "security-bot",
+    "timestamp": "2024-08-12 14:05:00+00:00",
+    "assigned_team": "security",
+    "severity": "high",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-005",
+      "jira": "PROJ-005",
+      "azure": "AZURE-005"
+    }
+  },
+  {
+    "id": "INC006",
+    "title": "Payment gateway timeout \u00e2\u20ac\u201d Stripe API 503",
+    "description": "Stripe API returning HTTP-503. Payment service unavailable, timing out.",
+    "reported_by": "monitoring",
+    "timestamp": "2024-08-12 12:11:00+00:00",
+    "assigned_team": "backend",
+    "severity": "high",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-006",
+      "jira": "PROJ-006",
+      "azure": "AZURE-006"
+    }
+  },
+  {
+    "id": "INC007",
+    "title": "Intermittent packet loss on VLAN 30",
+    "description": "VLAN 30 experiencing intermittent packet loss. Degraded performance observed.",
+    "reported_by": "noc-team",
+    "timestamp": "2024-08-12 15:00:00+00:00",
+    "assigned_team": "network",
+    "severity": "medium",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-007",
+      "jira": "PROJ-007",
+      "azure": "AZURE-007"
+    }
+  },
+  {
+    "id": "INC008",
+    "title": "Phishing email reported by 3 employees",
+    "description": "Multiple employees received a phishing email with suspicious attachment.",
+    "reported_by": "helpdesk",
+    "timestamp": "2024-08-12 11:00:00+00:00",
+    "assigned_team": "security",
+    "severity": "medium",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-008",
+      "jira": "PROJ-008",
+      "azure": "AZURE-008"
+    }
+  },
+  {
+    "id": "INC009",
+    "title": "API response slow \u00e2\u20ac\u201d P95 latency 4.2s",
+    "description": "API is slow and degraded. Response time warning threshold breached.",
+    "reported_by": "apm-tool",
+    "timestamp": "2024-08-12 13:50:00+00:00",
+    "assigned_team": "backend",
+    "severity": "medium",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-009",
+      "jira": "PROJ-009",
+      "azure": "AZURE-009"
+    }
+  },
+  {
+    "id": "INC011",
+    "title": "Minor firewall rule misconfiguration found",
+    "description": "Firewall rule misconfiguration detected but not actively exploited. Low risk.",
+    "reported_by": "audit-scan",
+    "timestamp": "2024-08-12 16:00:00+00:00",
+    "assigned_team": "security",
+    "severity": "medium",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-010",
+      "jira": "PROJ-010",
+      "azure": "AZURE-010"
+    }
+  },
+  {
+    "id": "INC012",
+    "title": "DNS resolution intermittent on 10.2.0.0/16",
+    "description": "DNS intermittent failures observed on subnet 10.2.0.0. UDP queries degraded.",
+    "reported_by": "monitoring",
+    "timestamp": "2024-08-12 14:30:00+00:00",
+    "assigned_team": "network",
+    "severity": "medium",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-011",
+      "jira": "PROJ-011",
+      "azure": "AZURE-011"
+    }
+  },
+  {
+    "id": "INC003",
+    "title": "Checkout service returning NullPointerException",
+    "description": "App is throwing NullPointerException on checkout flow. HTTP-500 errors seen.",
+    "reported_by": "dev-team",
+    "timestamp": "2024-08-12 13:15:00+00:00",
+    "assigned_team": "backend",
+    "severity": "low",
+    "ticket_ids": {
+      "snow": "MOCKSNOW-012",
+      "jira": "PROJ-012",
+      "azure": "AZURE-012"
+    }
+  }
+]
